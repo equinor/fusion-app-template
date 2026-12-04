@@ -9,7 +9,7 @@
     "yarn": "please-use-pnpm",
     "pnpm": ">=10"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "check": "biome check",
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.6",
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "typescript": "^7.0.2"
   }
 }
