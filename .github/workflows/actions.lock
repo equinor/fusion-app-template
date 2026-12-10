@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/app-resolver.yml':
         - 'actions/checkout@v7.0.1'
-        - 'equinor/fusion-action-app-change@v2.0.0'
+        - 'equinor/fusion-action-app-change@v2.0.1'
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v4.4.0'
@@ -30,7 +30,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/publish.yml':
         - 'actions/download-artifact@v8.0.2'
-        - 'equinor/fusion-action-app-publish@v2.2.2'
+        - 'equinor/fusion-action-app-publish@v2.2.3'
     '.github/workflows/skills-sync.yml': []
     '.github/workflows/test-coverage.yml':
         - 'actions/checkout@v7.0.1'
@@ -92,14 +92,14 @@ dependencies:
         commit: 'sha1-74c2d9210b4fc44c84d8213f61d7ec99837b7aa0'
         owner_id: 4287128
         repo_id: 501176456
-    'equinor/fusion-action-app-change@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-d8a648b086ef109b264fac386b34706f8d1ecff5'
+    'equinor/fusion-action-app-change@v2.0.1':
+        ref: 'v2.0.1'
+        commit: 'sha1-53f4002036e5b142808b5aed81dde37810cc8e3c'
         owner_id: 525862
         repo_id: 1134859832
-    'equinor/fusion-action-app-publish@v2.2.2':
-        ref: 'v2.2.2'
-        commit: 'sha1-f10c214a7ae13239b6f70c1b2363633cdb58f802'
+    'equinor/fusion-action-app-publish@v2.2.3':
+        ref: 'v2.2.3'
+        commit: 'sha1-3ab27a3978bbd693202a08a4ccd0a3f5561607fa'
         owner_id: 525862
         repo_id: 1132819818
         uses:
