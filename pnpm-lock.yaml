@@ -266,8 +266,8 @@ importers:
         specifier: ^9.2.6
         version: 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-react-side-sheet':
-        specifier: ^2.1.1
-        version: 2.1.1(@equinor/eds-core-react@2.6.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@equinor/eds-icons@1.7.0)(@equinor/eds-tokens@2.3.2)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: ^3.0.0
+        version: 3.0.0(@equinor/eds-core-react@2.6.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@equinor/eds-icons@1.7.0)(@equinor/eds-tokens@2.3.2)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -943,8 +943,8 @@ packages:
       react:
         optional: true
 
-  '@equinor/fusion-react-side-sheet@2.1.1':
-    resolution: {integrity: sha512-HOj79lzxP5eRVHr/YJjq2C3f2HG/pSFjS0WsvVvFB9awveoh8VX6eZMBqvhRgn/eiaBve2LDn/PO+yESI1nlJg==}
+  '@equinor/fusion-react-side-sheet@3.0.0':
+    resolution: {integrity: sha512-jPpznLxsfxq/MSn3+IAG7VaVVzsFUxXazTjzW9kxVet5qMB/7WDD2qst2sNAfVBlPrjnkSATajJBjxU1EjaKgw==}
     peerDependencies:
       '@equinor/eds-core-react': ^2
       '@equinor/eds-icons': ^1
@@ -4352,7 +4352,7 @@ snapshots:
     transitivePeerDependencies:
       - chalk
 
-  '@equinor/fusion-react-side-sheet@2.1.1(@equinor/eds-core-react@2.6.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@equinor/eds-icons@1.7.0)(@equinor/eds-tokens@2.3.2)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@equinor/fusion-react-side-sheet@3.0.0(@equinor/eds-core-react@2.6.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@equinor/eds-icons@1.7.0)(@equinor/eds-tokens@2.3.2)(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@equinor/eds-core-react': 2.6.4(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@equinor/eds-icons': 1.7.0
