@@ -205,11 +205,11 @@ importers:
   apps/bare:
     dependencies:
       '@equinor/fusion-framework-cli':
-        specifier: ^15.7.1
-        version: 15.8.1(f3f14de71b602b8e04ae913dea388333)
+        specifier: ^15.8.3
+        version: 15.8.3(a403439caa7986853e95c2423ef4a0fe)
       '@equinor/fusion-framework-react-app':
-        specifier: ^14.3.7
-        version: 14.4.1(bc3dc100ee31b6882a6bc8f1bbe79e45)
+        specifier: ^14.4.2
+        version: 14.4.2(7a6b7f8f304df41359576f95e7aec48a)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -242,26 +242,26 @@ importers:
         specifier: ^2.3.2
         version: 2.3.2
       '@equinor/fusion-framework-cli':
-        specifier: ^15.7.1
-        version: 15.8.1(ed7c31d0887a274313e0393adea4d38c)
+        specifier: ^15.8.3
+        version: 15.8.3(4692a45d643295c24a80372a8723ece6)
       '@equinor/fusion-framework-module-http':
-        specifier: ^8.1.4
-        version: 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+        specifier: ^9.0.0
+        version: 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-navigation':
         specifier: ^8.0.1
         version: 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
       '@equinor/fusion-framework-react-ag-grid':
-        specifier: ^37.1.4
-        version: 37.1.6(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^38.0.0
+        version: 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@equinor/fusion-framework-react-app':
-        specifier: ^14.3.7
-        version: 14.4.1(3612fd39280b836d285d6f44e9fef778)
+        specifier: ^14.4.2
+        version: 14.4.2(4e7543e87404e74d9d585c98f8e9e155)
       '@equinor/fusion-framework-react-module-context':
         specifier: ^7.0.6
         version: 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@equinor/fusion-framework-react-router':
-        specifier: ^2.4.7
-        version: 2.4.9(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: ^2.4.10
+        version: 2.4.10(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
       '@equinor/fusion-observable':
         specifier: ^9.2.6
         version: 9.2.7(@types/react@19.3.3)(react@19.3.1)
@@ -550,19 +550,19 @@ packages:
       react-dom: ^18 || ^19
       styled-components: ^6
 
-  '@equinor/fusion-framework-app@13.3.1':
-    resolution: {integrity: sha512-DDiRw0e0tEThEzo7S00TmOfzPbXMCRI9zRcmPVlrY9l58LvJJHclTW3s/CuBq8Y+L4U8RvNqiuvFpj7MQMjljQ==}
+  '@equinor/fusion-framework-app@13.3.2':
+    resolution: {integrity: sha512-u/GUhXSlxxeGgmEfuoeEVJbjXhwfzlt/B0LfJRyP7zpakhbhMYYPUReN/frtKHsQOT7soUhlBWtuC1ppX9Yh3Q==}
     peerDependencies:
       '@equinor/fusion-framework-module-bookmark': ^4.2.1
-      '@equinor/fusion-framework-module-state': ^2.1.1
+      '@equinor/fusion-framework-module-state': ^2.1.2
     peerDependenciesMeta:
       '@equinor/fusion-framework-module-bookmark':
         optional: true
       '@equinor/fusion-framework-module-state':
         optional: true
 
-  '@equinor/fusion-framework-cli@15.8.1':
-    resolution: {integrity: sha512-LVuQyiFFlvIeUjXHuPjBfQXFbXFTpt/7lQs3GG1XQmruTesawxkPqz5jvBzwDahs8jmpZqNMtNd2zb4vASKnLQ==}
+  '@equinor/fusion-framework-cli@15.8.3':
+    resolution: {integrity: sha512-BOenFsTd1RoBvp93GAXbR/BNAq5Yv5zgZLUJ6MhgfHR4NjwXxH8x4/LzlFYBGsFQ4po/+MAsiaz48olc+xB65w==}
     engines: {node: '>=22.22.2'}
     hasBin: true
     peerDependencies:
@@ -571,27 +571,27 @@ packages:
       typescript:
         optional: true
 
-  '@equinor/fusion-framework-dev-portal@11.1.12':
-    resolution: {integrity: sha512-qVeDIZ6fuBKz6uUqcjyp2v0JC+Sqi1rPnakLdQVApQPn0p7nV/yeFfrbz35zdJ0J/waseG8ZAB9nu62K9UjT5A==}
+  '@equinor/fusion-framework-dev-portal@11.2.0':
+    resolution: {integrity: sha512-+UnXtZzsG0bxxhKJP2RKIK1qV+P4AeIBC60DFx/HO21+jU9L5yHsxmQn0Cl1wxz8i63co5d69YI3DRk6w7uF+w==}
     peerDependencies:
-      '@equinor/fusion-framework': 9.1.1
-      '@equinor/fusion-framework-app': 13.3.1
-      '@equinor/fusion-framework-dev-server': 2.3.5
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1
-      '@equinor/fusion-framework-module-analytics': 3.1.14
+      '@equinor/fusion-framework': 9.1.2
+      '@equinor/fusion-framework-app': 13.3.2
+      '@equinor/fusion-framework-dev-server': 2.3.6
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0
+      '@equinor/fusion-framework-module-analytics': 3.1.15
       '@equinor/fusion-framework-module-app': 8.3.1
       '@equinor/fusion-framework-module-bookmark': 4.2.1
       '@equinor/fusion-framework-module-context': 9.1.1
       '@equinor/fusion-framework-module-feature-flag': 2.2.1
       '@equinor/fusion-framework-module-navigation': 8.0.1
-      '@equinor/fusion-framework-module-roles': ^0.4.1
+      '@equinor/fusion-framework-module-roles': ^0.4.2
       '@equinor/fusion-framework-module-services': 8.2.1
       '@equinor/fusion-framework-module-telemetry': 8.0.1
       '@equinor/fusion-framework-plugin-context-navigation': 1.1.2
       '@equinor/fusion-framework-react': 9.0.6
-      '@equinor/fusion-framework-react-components-bookmark': 2.0.9
+      '@equinor/fusion-framework-react-components-bookmark': 3.0.0
       '@equinor/fusion-framework-react-components-people-provider': 2.0.11
-      '@equinor/fusion-framework-react-components-roles': ^0.2.4
+      '@equinor/fusion-framework-react-components-roles': ^0.3.0
       '@equinor/fusion-framework-react-module-bookmark': 7.0.5
       '@equinor/fusion-observable': 9.2.7
       '@equinor/fusion-query': 7.0.9
@@ -637,15 +637,14 @@ packages:
       '@equinor/fusion-query':
         optional: true
 
-  '@equinor/fusion-framework-dev-server@2.3.5':
-    resolution: {integrity: sha512-SJTiUQQNzB7igo92iqQ6nEIduvmqwBulG97UDNGnV13vzuYR1xJa+lzmiuLibK7LYp+6SKQQ+/fm4PqL5zzWrQ==}
+  '@equinor/fusion-framework-dev-server@2.3.6':
+    resolution: {integrity: sha512-e2Ps1CDcHGXUfPA7kg1G6fLOEKtKxAR6blqMvjw40jjHkQnQYa7l4CZS708Na62GxTw7MtWNpUbvct8XiclVxg==}
     peerDependencies:
       vite: ^7.0.0 || ^8.0.0
 
-  '@equinor/fusion-framework-module-ag-grid@37.2.1':
-    resolution: {integrity: sha512-lyJsAos5gF4OWM2rwyW3ZnxvVy95mQMTrclAmFFZ7pXFq4yTqRCV5c/KaWg+48ZVE9gd+2SG9zsRn6m+SNK7YQ==}
+  '@equinor/fusion-framework-module-ag-grid@38.0.0':
+    resolution: {integrity: sha512-hsoo/YbvkZV3rMrtKdAjlPHlAn+gH7D52Fkyw8KHwWJHI3oUkNpxDEZYTHiblDQ7ACghLG3lrQC8tTjYZGSvfg==}
     peerDependencies:
-      '@equinor/eds-tokens': ^2.0.0
       '@equinor/fusion-framework-module': ^6.2.1
       '@equinor/fusion-framework-module-telemetry': ^8.0.1
       ag-charts-enterprise: '*'
@@ -686,8 +685,8 @@ packages:
   '@equinor/fusion-framework-module-event@6.1.5':
     resolution: {integrity: sha512-oVgGvb6xlZLiX3XpsdbXWwVoJ6CW2bLZm7sOVotQ78N5oESx6lz1jkox0NDuujDGwW5QknKcN9VnI03CMTkb1g==}
 
-  '@equinor/fusion-framework-module-http@8.1.6':
-    resolution: {integrity: sha512-bl7o+e/ry4jD+jCMvp8FHZBPb/atdX1SYcKfP+0u6uEWT/9OVEYu+sYFBTR+NHpqFjk4Qm6G9/QdwyXVgiQqJQ==}
+  '@equinor/fusion-framework-module-http@9.0.0':
+    resolution: {integrity: sha512-e3/IhTT6Z0E0/LAB4ew1VulKHmVihYb/AIexoUGUH47T8RbUGIbQ51A/sQMLMGf+a/sLj2Ft/qV9uBw8Wn1Orw==}
 
   '@equinor/fusion-framework-module-msal@12.1.1':
     resolution: {integrity: sha512-HzpPaxgkcDiJ4UFrW7VYkv8lC9rmv2dOTR3nt5O6l4bm+8vJRLhSBt3L+2mpflEUb93UdH7/2E2Ow1HHXBW6Xg==}
@@ -712,8 +711,8 @@ packages:
       '@remix-run/router': ^1.23.3
       rxjs: ^7.0.0
 
-  '@equinor/fusion-framework-module-service-discovery@10.3.1':
-    resolution: {integrity: sha512-+M1snP2FoyAV7hQRkfUK8/om8dLrU2ZMM0XVeLdjmc89tc/HIuXr1T8TBxPthrOzPV4s0ipKYiJ2Be188bx+2Q==}
+  '@equinor/fusion-framework-module-service-discovery@10.3.2':
+    resolution: {integrity: sha512-Tu6U9TJn/87Hx7rlWXyPmZA5PfKuvh0GRrklpHyO8Zy73nkEd7B/E4uUviQLxhp0PXZPHGQbSFW8RWZYenJSLQ==}
 
   '@equinor/fusion-framework-module-services@8.2.1':
     resolution: {integrity: sha512-WvL1A8gBcQSC9wxFRcS1skae2uOUTgV5DH5z/jFq8G/XmQXrcHnbnysRyQG+wN+99qHXzzgAhQwMWutvf/3CFA==}
@@ -764,27 +763,27 @@ packages:
       '@equinor/fusion-framework-module-navigation': ^8.0.1
       rxjs: ^7.8.1
 
-  '@equinor/fusion-framework-react-ag-grid@37.1.6':
-    resolution: {integrity: sha512-gDZEeam3P+w78JGMBgJ904Plwf6K9UR4eHDsK9CVcG/HyiH8RbtdxOyX3Ri2SySMyw64UC/Aecd5mOSFrTa1ig==}
+  '@equinor/fusion-framework-react-ag-grid@38.0.0':
+    resolution: {integrity: sha512-fE6Ewz4Ekfz2kjYeoCx4l9EL11QCJ2ddygaWZVyZQKc/td9BBydhEoxCC3EF7eevXIIsAbVCCQnhTlCQKspnBg==}
     peerDependencies:
       '@equinor/fusion-framework-react-module': ^4.0.8
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@equinor/fusion-framework-react-app@14.4.1':
-    resolution: {integrity: sha512-AdsVK5obJcZTNYoXkXeYxGuDM9twiKCtvSOVT7BQaEu/agVDlvpMxbbldKKsYaHhPVwZgak03wP8DD/hBd2NRQ==}
+  '@equinor/fusion-framework-react-app@14.4.2':
+    resolution: {integrity: sha512-2I5kCh9T5C84LsQK56uPplEMnzS9QZA8Rf7edamw1iKXFB28o0uoLFPwZwf4LOiPeE88mbjTnyt92ye3div1+A==}
     peerDependencies:
-      '@equinor/fusion-framework-module-ag-grid': ^37.2.1
+      '@equinor/fusion-framework-module-ag-grid': ^38.0.0
       '@equinor/fusion-framework-module-feature-flag': '*'
       '@equinor/fusion-framework-module-msal': ^12.1.1
       '@equinor/fusion-framework-module-navigation': '*'
-      '@equinor/fusion-framework-module-roles': ^0.4.1
-      '@equinor/fusion-framework-module-state': ^2.1.1
-      '@equinor/fusion-framework-react-ag-grid': ^37.1.6
+      '@equinor/fusion-framework-module-roles': ^0.4.2
+      '@equinor/fusion-framework-module-state': ^2.1.2
+      '@equinor/fusion-framework-react-ag-grid': ^38.0.0
       '@equinor/fusion-framework-react-module-ag-grid': '*'
       '@equinor/fusion-framework-react-module-bookmark': '*'
       '@equinor/fusion-framework-react-module-context': '*'
-      '@equinor/fusion-framework-react-router': ^2.4.9
+      '@equinor/fusion-framework-react-router': ^2.4.10
       '@equinor/fusion-observable': '*'
       '@types/react': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -832,10 +831,10 @@ packages:
       react-dom:
         optional: true
 
-  '@equinor/fusion-framework-react-module-http@12.0.5':
-    resolution: {integrity: sha512-cT6TWRxiYOX1AaVBX2k1KdjTTH5/OBYd+wDly5PTfBNyz7aEmycGO5qz0i/5p0mwDPDET5USxrFeItEkDcZMUA==}
+  '@equinor/fusion-framework-react-module-http@12.0.6':
+    resolution: {integrity: sha512-MrBkTtNdzEUe1Ztzjqp6JFGc4ysr9LYBQzOvMsRd0xYetN8uUNh4zdU1KNFDzDPXrWRjcIzXE71SZqwEm9KhnA==}
     peerDependencies:
-      '@equinor/fusion-framework-module-http': ^8.1.6
+      '@equinor/fusion-framework-module-http': ^9.0.0
       '@equinor/fusion-framework-react-module': ^4.0.8
       '@types/react': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -858,8 +857,8 @@ packages:
       react-dom:
         optional: true
 
-  '@equinor/fusion-framework-react-router@2.4.9':
-    resolution: {integrity: sha512-XDho90rfXfcNJDoYPvI7DzrQJ/0x+M7DMlhc3rDo5vinQa4wel+3ZuiVcKM/shxP63/6uMEQJafti/3jBE7iiA==}
+  '@equinor/fusion-framework-react-router@2.4.10':
+    resolution: {integrity: sha512-1GyrSNh/+LbVeTPgPiRIS1c86unLBEozi0KACT0WMfc8yOP8bLb0j9yIUTkPZzp2ccAaHnyre74c8HaUULrONg==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -908,11 +907,11 @@ packages:
       vite:
         optional: true
 
-  '@equinor/fusion-framework-vite-plugin-spa@5.2.6':
-    resolution: {integrity: sha512-/tJHWdupeF7ZLXkNzKxLdnqlM0BeXH2NBql8CJhYGspE+mpo9PqJ29+S14vDw+mfr5lkjniJlxuToLh30pz9Ww==}
+  '@equinor/fusion-framework-vite-plugin-spa@5.2.7':
+    resolution: {integrity: sha512-UTV6bgBIDRHh2NbaU/geg/GCxmmK04l4PjQEOVH2HhjAB4t/r72lWKfG2mutVi2u+2CjxzlsSgIGQUu14+sWBg==}
 
-  '@equinor/fusion-framework@9.1.1':
-    resolution: {integrity: sha512-wIj4vlYWtpMIHDwcxBSkBsjAk9XKlzr1CCDJbfPIDa3nK9a08h1fc9gIGg+zSBi9Rp9OsGRQLrhpbjDahu7NEQ==}
+  '@equinor/fusion-framework@9.1.2':
+    resolution: {integrity: sha512-GE+ncMBDhNhWsRs08+TaoKTb8fuEqh3gux4xIi+0qjNw6c5z/XLGGSCuo65/r6XQtDsHJRqIgk3MsvoUW0ubKg==}
 
   '@equinor/fusion-imports@2.0.9':
     resolution: {integrity: sha512-oRxKZfIRwguq8MFXBp5xN35W1f+hdeaXZZqev1XozAQL0aVX5WQaEeRdRE8h4jt+n0BHx4XWKgAm6NcOXrbIOg==}
@@ -1780,35 +1779,35 @@ packages:
       oxc-transform-react:
         optional: true
 
-  ag-charts-community@14.2.0:
-    resolution: {integrity: sha512-AQ9u5jJGjCGWY19XMehZFhC5db6e9J5DGCurSGjm1h9MUkfTQfj9KMDHLhTQqdNhVvTXI7J4OB8ZNbWMh3TJug==}
+  ag-charts-community@14.3.0:
+    resolution: {integrity: sha512-rrvL9hSEFOJ9Y3vKrChlekX4c4wV/zevNGdtufuSIgyDAEh6v8SVRz9DuUdZKhjo8xEXGEfdhbUNmjMHzyYFMQ==}
 
-  ag-charts-core@14.2.0:
-    resolution: {integrity: sha512-te4u0sFYMNuzfZMU/uh3nVEctIFpsAfLFBJIJtlMqBKI8otYdB3y4M5Ax8KAAg888X6G1lDaBW8FoNGzX3caSg==}
+  ag-charts-core@14.3.0:
+    resolution: {integrity: sha512-8RRcQlIplanR55Y+9x1Mg991zKpY/Wd+v5VyLEgpo7/ZM+1EwfqNf2vur0uj/QqTOUAbA5zJFTqArhOpOLMfKw==}
 
-  ag-charts-enterprise@14.2.0:
-    resolution: {integrity: sha512-Qw/TICVK1lGfiz5L4QPgzTD2bffWfRWMydvnlH/fbWUUz7E9noE/bERD+E65nRKmzH+++i7hSvQDGEob13SRPA==}
+  ag-charts-enterprise@14.3.0:
+    resolution: {integrity: sha512-wpNwV4rQ27A+CbIXOAwYaCvjT7Hp/FYb+jy3R+SLfP1xuPISjw2kD7rNnHHwfWDn5dqrWNz7bemochlbJ72Q2A==}
 
-  ag-charts-locale@14.2.0:
-    resolution: {integrity: sha512-zoG9yxh193FKc7jvx9FFp8oWUTcYIzHJLNmq1+54KCIe0us9Ay5odkp31y7WJX5gDtty8hKq+uyOEBPXtE9GHw==}
+  ag-charts-locale@14.3.0:
+    resolution: {integrity: sha512-GnvnGooJyMjAVw3UxtzADsCi2aJQ9p+GsidmHC5KQcEvQCWEatzJ7Y1HFqpv05koM49caILtq1MLr7rYayzilQ==}
 
-  ag-charts-types@14.2.0:
-    resolution: {integrity: sha512-4pDV6/4zbzPN7t607Gr1o6DO9RhmPafQGr+hIpTJBaerbaMoC+WOO3v/wkxFbvCNrHKOexEKSfNTH7PaAR4UzA==}
+  ag-charts-types@14.3.0:
+    resolution: {integrity: sha512-6VtzUYBKN5mFY24/Eye3RUn1AAq7s+/B4hEu83ZOK/Pjqx26tHq2MoxiXlBE8F7oQO0VpjV5rZZaw6wxSpMNJg==}
 
-  ag-grid-community@36.2.0:
-    resolution: {integrity: sha512-tK0Toj7t0fV/OMLPnDc0xlYKAqDbnCT3iJodYSn2TJ541caU8jPdYwWhMdW+AP2+pUNwFiJVgc04eJNfvBPsWw==}
+  ag-grid-community@36.3.0:
+    resolution: {integrity: sha512-0JRaIwE82TuOcx+upA3OnTyhDAIUDqrMxLoBib6yVON0SyfICdpOnwD4QdiT0A1lgrC8SkzLBFRst73bTREF6Q==}
 
-  ag-grid-enterprise@36.2.0:
-    resolution: {integrity: sha512-xwc8yVqjSaJPb0sPzFeLoidtF+cGBMyqXQHmkRzuBj1o44cibCoTP3ICshhc5upfc+ewhSYknBC8KPxcB+d0Ag==}
+  ag-grid-enterprise@36.3.0:
+    resolution: {integrity: sha512-VZ1t+3MeoSFDlwMvacJbNu+A6b2gSceiaKh44c//DB4mZAMvKxsZAFCw4/51TAw/MkW5FKeVIwpUreHEemkf4g==}
 
-  ag-grid-react@36.2.0:
-    resolution: {integrity: sha512-7dsaR4Ga8/bJAOov7XJqxsDc1JAjUU5Bmh9+s4U9+/TKIdSsaVo53SuZb2yEFSB1elv3eh6aZP8a1fqGZehXwA==}
+  ag-grid-react@36.3.0:
+    resolution: {integrity: sha512-Ttpb5J7b3oun8AdzTrLnXd5iMyh/G3R1esdG3nXnrfPC4kzFsM3sD0/h/wATE3dw7MH1oEKERa7xvQ+8QLuk1A==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  ag-stack@36.2.0:
-    resolution: {integrity: sha512-f3XT2htFs9dUPcHni2z9ak69QNta5ODEpooHuuNvbjN98JkokpEqRQ9YLQHQJFdCcgi9Ybs/j3zkkvmNRamIPg==}
+  ag-stack@36.3.0:
+    resolution: {integrity: sha512-KbX/b6cM0GIJ4cz6W3jk8YoDG/XpqOC4WurYl8CDuQtER2d4rihjPI4tOLN4LqS0yfVspZ31ED1273kfG+6m0w==}
 
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
@@ -3230,13 +3229,13 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       styled-components: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@equinor/fusion-framework-app@13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework-app@13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
       lodash.clonedeep: 4.5.0
@@ -3258,13 +3257,13 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-app@13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework-app@13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))
       lodash.clonedeep: 4.5.0
@@ -3286,11 +3285,11 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-cli@15.8.1(ed7c31d0887a274313e0393adea4d38c)':
+  '@equinor/fusion-framework-cli@15.8.3(4692a45d643295c24a80372a8723ece6)':
     dependencies:
       '@azure/monitor-opentelemetry-exporter': 1.0.0-beta.47
-      '@equinor/fusion-framework-dev-portal': 11.1.12(233dbafa66d36ff8331999db5a823595)
-      '@equinor/fusion-framework-dev-server': 2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
+      '@equinor/fusion-framework-dev-portal': 11.2.0(9f10cfb728f3297cf9135586a3384d08)
+      '@equinor/fusion-framework-dev-server': 2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
       '@equinor/fusion-framework-module-azure-identity': 0.4.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(react@19.3.1)
       '@equinor/fusion-framework-vite-plugin-raw-imports': 2.0.7
       '@equinor/fusion-framework-vite-plugin-react-router': 0.1.7(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
@@ -3362,11 +3361,11 @@ snapshots:
       - tsx
       - yaml
 
-  '@equinor/fusion-framework-cli@15.8.1(f3f14de71b602b8e04ae913dea388333)':
+  '@equinor/fusion-framework-cli@15.8.3(a403439caa7986853e95c2423ef4a0fe)':
     dependencies:
       '@azure/monitor-opentelemetry-exporter': 1.0.0-beta.47
-      '@equinor/fusion-framework-dev-portal': 11.1.12(3754f584a12600844ee9001a67c4ae12)
-      '@equinor/fusion-framework-dev-server': 2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
+      '@equinor/fusion-framework-dev-portal': 11.2.0(042100303f651a1cae14fd19b14b9526)
+      '@equinor/fusion-framework-dev-server': 2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
       '@equinor/fusion-framework-module-azure-identity': 0.4.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(react@19.3.1)
       '@equinor/fusion-framework-vite-plugin-raw-imports': 2.0.7
       '@equinor/fusion-framework-vite-plugin-react-router': 0.1.7(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
@@ -3438,44 +3437,44 @@ snapshots:
       - tsx
       - yaml
 
-  '@equinor/fusion-framework-dev-portal@11.1.12(233dbafa66d36ff8331999db5a823595)':
-    dependencies:
-      '@equinor/fusion-framework-plugin-context-navigation': 1.1.2(e59f71c37783172f56be60c804256ca0)
-    optionalDependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-app': 13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-dev-server': 2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
-      '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
-      '@equinor/fusion-framework-module-context': 9.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
-      '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
-      '@equinor/fusion-framework-module-services': 8.2.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(odata-query@8.1.0)(react@19.3.1)
-      '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
-      '@equinor/fusion-framework-react': 9.0.6(4003d91fec1384d63d9e4205037d0084)
-      '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
-      '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
-
-  '@equinor/fusion-framework-dev-portal@11.1.12(3754f584a12600844ee9001a67c4ae12)':
+  '@equinor/fusion-framework-dev-portal@11.2.0(042100303f651a1cae14fd19b14b9526)':
     dependencies:
       '@equinor/fusion-framework-plugin-context-navigation': 1.1.2(1c9db8b9cda6fa4910c5367c657b7b3d)
     optionalDependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-app': 13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-dev-server': 2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-app': 13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-dev-server': 2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
       '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
       '@equinor/fusion-framework-module-context': 9.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
       '@equinor/fusion-framework-module-services': 8.2.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(odata-query@8.1.0)(react@19.3.1)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))
-      '@equinor/fusion-framework-react': 9.0.6(6deade3f2d438f88581a5bd323abb151)
+      '@equinor/fusion-framework-react': 9.0.6(12aa81e362f060fd6ced3128d77146e8)
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
 
-  '@equinor/fusion-framework-dev-server@2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)':
+  '@equinor/fusion-framework-dev-portal@11.2.0(9f10cfb728f3297cf9135586a3384d08)':
+    dependencies:
+      '@equinor/fusion-framework-plugin-context-navigation': 1.1.2(e59f71c37783172f56be60c804256ca0)
+    optionalDependencies:
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-app': 13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-dev-server': 2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
+      '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
+      '@equinor/fusion-framework-module-context': 9.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
+      '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
+      '@equinor/fusion-framework-module-services': 8.2.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(odata-query@8.1.0)(react@19.3.1)
+      '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
+      '@equinor/fusion-framework-react': 9.0.6(415b3b68ab587a3915bc9adb072873f7)
+      '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
+      '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
+
+  '@equinor/fusion-framework-dev-server@2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-vite-plugin-api-service': 3.0.2(debug@4.4.3)
-      '@equinor/fusion-framework-vite-plugin-spa': 5.2.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-vite-plugin-spa': 5.2.7(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-log': 2.0.9(chalk@6.0.1)(rxjs@7.8.2)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
       vite: 8.4.1(esbuild@0.28.2)(yaml@2.9.1)
@@ -3500,10 +3499,10 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-dev-server@2.3.5(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)':
+  '@equinor/fusion-framework-dev-server@2.3.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(debug@4.4.3)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)(typescript@7.0.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-vite-plugin-api-service': 3.0.2(debug@4.4.3)
-      '@equinor/fusion-framework-vite-plugin-spa': 5.2.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-vite-plugin-spa': 5.2.7(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-log': 2.0.9(chalk@6.0.1)(rxjs@7.8.2)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
       vite: 8.4.1(esbuild@0.28.2)(yaml@2.9.1)
@@ -3528,25 +3527,23 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-module-ag-grid@37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)':
+  '@equinor/fusion-framework-module-ag-grid@38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)':
     dependencies:
-      '@equinor/eds-tokens': 2.3.2
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      ag-grid-community: 36.2.0
-      ag-grid-enterprise: 36.2.0
+      ag-grid-community: 36.3.0
+      ag-grid-enterprise: 36.3.0
     optionalDependencies:
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
-      ag-charts-enterprise: 14.2.0
+      ag-charts-enterprise: 14.3.0
 
-  '@equinor/fusion-framework-module-ag-grid@37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)':
+  '@equinor/fusion-framework-module-ag-grid@38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)':
     dependencies:
-      '@equinor/eds-tokens': 2.3.2
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      ag-grid-community: 36.2.0
-      ag-grid-enterprise: 36.2.0
+      ag-grid-community: 36.3.0
+      ag-grid-enterprise: 36.3.0
     optionalDependencies:
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))
-      ag-charts-enterprise: 14.2.0
+      ag-charts-enterprise: 14.3.0
     optional: true
 
   '@equinor/fusion-framework-module-app@8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)':
@@ -3659,7 +3656,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/semver'
 
-  '@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
@@ -3671,7 +3668,7 @@ snapshots:
       - semver
       - typescript
 
-  '@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
@@ -3714,10 +3711,10 @@ snapshots:
       uuid: 14.0.3
       zod: 4.6.7
 
-  '@equinor/fusion-framework-module-service-discovery@10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-service-discovery@10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
@@ -3737,10 +3734,10 @@ snapshots:
       - semver
       - typescript
 
-  '@equinor/fusion-framework-module-service-discovery@10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-service-discovery@10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
@@ -3760,10 +3757,10 @@ snapshots:
       - semver
       - typescript
 
-  '@equinor/fusion-framework-module-service-discovery@10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-service-discovery@10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
@@ -3783,10 +3780,10 @@ snapshots:
       - semver
       - typescript
 
-  '@equinor/fusion-framework-module-service-discovery@10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
+  '@equinor/fusion-framework-module-service-discovery@10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@equinor/fusion-query': 7.0.9(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
@@ -3928,55 +3925,53 @@ snapshots:
       '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
       rxjs: 7.8.2
 
-  '@equinor/fusion-framework-react-ag-grid@37.1.6(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@equinor/fusion-framework-react-ag-grid@38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      ag-grid-community: 36.2.0
-      ag-grid-enterprise: 36.2.0
-      ag-grid-react: 36.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      ag-grid-community: 36.3.0
+      ag-grid-enterprise: 36.3.0
+      ag-grid-react: 36.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
-      - '@equinor/eds-tokens'
       - '@equinor/fusion-framework-module'
       - '@equinor/fusion-framework-module-telemetry'
       - ag-charts-enterprise
 
-  '@equinor/fusion-framework-react-ag-grid@37.1.6(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@equinor/fusion-framework-react-ag-grid@38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      ag-grid-community: 36.2.0
-      ag-grid-enterprise: 36.2.0
-      ag-grid-react: 36.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      ag-grid-community: 36.3.0
+      ag-grid-enterprise: 36.3.0
+      ag-grid-react: 36.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
-      - '@equinor/eds-tokens'
       - '@equinor/fusion-framework-module'
       - '@equinor/fusion-framework-module-telemetry'
       - ag-charts-enterprise
     optional: true
 
-  '@equinor/fusion-framework-react-app@14.4.1(3612fd39280b836d285d6f44e9fef778)':
+  '@equinor/fusion-framework-react-app@14.4.2(4e7543e87404e74d9d585c98f8e9e155)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-app': 13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-app': 13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
-      '@equinor/fusion-framework-react': 9.0.6(4003d91fec1384d63d9e4205037d0084)
+      '@equinor/fusion-framework-react': 9.0.6(415b3b68ab587a3915bc9adb072873f7)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@equinor/fusion-framework-react-module-http': 12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-react-module-http': 12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
-      '@equinor/fusion-framework-react-ag-grid': 37.1.6(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
+      '@equinor/fusion-framework-react-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
-      '@equinor/fusion-framework-react-router': 2.4.9(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
+      '@equinor/fusion-framework-react-router': 2.4.10(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
@@ -4000,24 +3995,24 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-react-app@14.4.1(bc3dc100ee31b6882a6bc8f1bbe79e45)':
+  '@equinor/fusion-framework-react-app@14.4.2(7a6b7f8f304df41359576f95e7aec48a)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-app': 13.3.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework-app': 13.3.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-app': 8.3.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/react@19.3.3)(chalk@6.0.1)(react@19.3.1)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
-      '@equinor/fusion-framework-react': 9.0.6(6deade3f2d438f88581a5bd323abb151)
+      '@equinor/fusion-framework-react': 9.0.6(12aa81e362f060fd6ced3128d77146e8)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@equinor/fusion-framework-react-module-http': 12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-react-module-http': 12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
-      '@equinor/fusion-framework-module-ag-grid': 37.2.1(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.2.0)(ag-grid-community@36.2.0)(ag-grid-enterprise@36.2.0)
-      '@equinor/fusion-framework-react-ag-grid': 37.1.6(@equinor/eds-tokens@2.3.2)(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-module-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(ag-charts-enterprise@14.3.0)(ag-grid-community@36.3.0)(ag-grid-enterprise@36.3.0)
+      '@equinor/fusion-framework-react-ag-grid': 38.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(ag-charts-enterprise@14.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
-      '@equinor/fusion-framework-react-router': 2.4.9(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
+      '@equinor/fusion-framework-react-router': 2.4.10(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
@@ -4080,18 +4075,18 @@ snapshots:
       - semver
     optional: true
 
-  '@equinor/fusion-framework-react-module-http@12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@equinor/fusion-framework-react-module-http@12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
 
-  '@equinor/fusion-framework-react-module-http@12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@equinor/fusion-framework-react-module-http@12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
@@ -4108,7 +4103,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/semver'
 
-  '@equinor/fusion-framework-react-router@2.4.9(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))':
+  '@equinor/fusion-framework-react-router@2.4.10(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(vite@8.4.1(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@equinor/fusion-framework-module-navigation': 8.0.1(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@remix-run/router@1.23.4)(rxjs@7.8.2)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4127,18 +4122,18 @@ snapshots:
       - rxjs
       - vite
 
-  '@equinor/fusion-framework-react@9.0.6(4003d91fec1384d63d9e4205037d0084)':
+  '@equinor/fusion-framework-react@9.0.6(12aa81e362f060fd6ced3128d77146e8)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@equinor/fusion-framework-react-module-http': 12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-react-module-http': 12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       rxjs: 7.8.2
     optionalDependencies:
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
+      '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -4156,18 +4151,18 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-react@9.0.6(6deade3f2d438f88581a5bd323abb151)':
+  '@equinor/fusion-framework-react@9.0.6(415b3b68ab587a3915bc9adb072873f7)':
     dependencies:
-      '@equinor/fusion-framework': 9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
+      '@equinor/fusion-framework': 9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-react-module': 4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@equinor/fusion-framework-react-module-http': 12.0.5(@equinor/fusion-framework-module-http@8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@equinor/fusion-framework-react-module-http': 12.0.6(@equinor/fusion-framework-module-http@9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2))(@equinor/fusion-framework-react-module@4.0.8(@types/react@19.3.3)(@types/semver@7.8.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@equinor/fusion-observable': 9.2.7(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       rxjs: 7.8.2
     optionalDependencies:
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
+      '@equinor/fusion-framework-react-module-context': 7.0.8(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@types/react': 19.3.3
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -4200,12 +4195,12 @@ snapshots:
     optionalDependencies:
       vite: 8.4.1(esbuild@0.28.2)(yaml@2.9.1)
 
-  '@equinor/fusion-framework-vite-plugin-spa@5.2.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework-vite-plugin-spa@5.2.7(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-module-service-discovery': 10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-service-discovery': 10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/context-zone': 2.12.0(@opentelemetry/api@1.10.0)
@@ -4232,12 +4227,12 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework-vite-plugin-spa@5.2.6(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework-vite-plugin-spa@5.2.7(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-module-service-discovery': 10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-service-discovery': 10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0))
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/context-zone': 2.12.0(@opentelemetry/api@1.10.0)
@@ -4264,14 +4259,14 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework@9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework@9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-context': 9.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-module-service-discovery': 10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-service-discovery': 10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-services': 8.2.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))(@types/react@19.3.3)(odata-query@8.1.0)(react@19.3.1)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-logs@0.223.2(@opentelemetry/api@1.9.1))
       rxjs: 7.8.2
@@ -4292,14 +4287,14 @@ snapshots:
       - typescript
       - zod
 
-  '@equinor/fusion-framework@9.1.1(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
+  '@equinor/fusion-framework@9.1.2(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(odata-query@8.1.0)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@equinor/fusion-framework-module': 6.2.1(@types/semver@7.8.0)
       '@equinor/fusion-framework-module-context': 9.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(rxjs@7.8.2)(semver@7.8.6)
       '@equinor/fusion-framework-module-event': 6.1.5(@types/semver@7.8.0)
-      '@equinor/fusion-framework-module-http': 8.1.6(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-http': 9.0.0(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-msal': 12.1.1(@equinor/fusion-framework-module-telemetry@8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0)))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@types/semver@7.8.0)(semver@7.8.6)(typescript@7.0.2)(zod@4.6.7)
-      '@equinor/fusion-framework-module-service-discovery': 10.3.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
+      '@equinor/fusion-framework-module-service-discovery': 10.3.2(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(@types/semver@7.8.0)(chalk@6.0.1)(react@19.3.1)(semver@7.8.6)(typescript@7.0.2)
       '@equinor/fusion-framework-module-services': 8.2.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))(@types/react@19.3.3)(odata-query@8.1.0)(react@19.3.1)
       '@equinor/fusion-framework-module-telemetry': 8.0.1(@equinor/fusion-framework-module-event@6.1.5(@types/semver@7.8.0))(@equinor/fusion-framework-module@6.2.1(@types/semver@7.8.0))(@equinor/fusion-observable@9.2.7(@types/react@19.3.3)(react@19.3.1))(@opentelemetry/api-logs@0.223.2)(@opentelemetry/resources@2.12.1(@opentelemetry/api@1.10.0))
       rxjs: 7.8.2
@@ -5015,50 +5010,50 @@ snapshots:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.4.1(esbuild@0.28.2)(yaml@2.9.1)
 
-  ag-charts-community@14.2.0:
+  ag-charts-community@14.3.0:
     dependencies:
-      ag-charts-core: 14.2.0
-      ag-charts-locale: 14.2.0
-      ag-charts-types: 14.2.0
+      ag-charts-core: 14.3.0
+      ag-charts-locale: 14.3.0
+      ag-charts-types: 14.3.0
     optional: true
 
-  ag-charts-core@14.2.0:
+  ag-charts-core@14.3.0:
     dependencies:
-      ag-charts-types: 14.2.0
+      ag-charts-types: 14.3.0
     optional: true
 
-  ag-charts-enterprise@14.2.0:
+  ag-charts-enterprise@14.3.0:
     dependencies:
-      ag-charts-community: 14.2.0
-      ag-charts-core: 14.2.0
+      ag-charts-community: 14.3.0
+      ag-charts-core: 14.3.0
     optional: true
 
-  ag-charts-locale@14.2.0:
+  ag-charts-locale@14.3.0:
     optional: true
 
-  ag-charts-types@14.2.0: {}
+  ag-charts-types@14.3.0: {}
 
-  ag-grid-community@36.2.0:
+  ag-grid-community@36.3.0:
     dependencies:
-      ag-charts-types: 14.2.0
-      ag-stack: 36.2.0
+      ag-charts-types: 14.3.0
+      ag-stack: 36.3.0
 
-  ag-grid-enterprise@36.2.0:
+  ag-grid-enterprise@36.3.0:
     dependencies:
-      ag-grid-community: 36.2.0
-      ag-stack: 36.2.0
+      ag-grid-community: 36.3.0
+      ag-stack: 36.3.0
     optionalDependencies:
-      ag-charts-community: 14.2.0
-      ag-charts-enterprise: 14.2.0
+      ag-charts-community: 14.3.0
+      ag-charts-enterprise: 14.3.0
 
-  ag-grid-react@36.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  ag-grid-react@36.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      ag-grid-community: 36.2.0
+      ag-grid-community: 36.3.0
       prop-types: 15.8.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  ag-stack@36.2.0: {}
+  ag-stack@36.3.0: {}
 
   agent-base@7.1.4: {}
 
