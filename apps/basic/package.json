@@ -55,7 +55,6 @@
     "@equinor/fusion-react-side-sheet": "^3.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-query": "^3.39.3",
     "rxjs": "^7.8.2",
     "styled-components": "^6.6.0"
   },

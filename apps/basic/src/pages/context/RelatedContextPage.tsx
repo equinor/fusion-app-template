@@ -8,15 +8,24 @@
 
 import { Typography } from '@equinor/eds-core-react';
 import { tokens } from '@equinor/eds-tokens';
-import styled from 'styled-components';
-import { useRelatedContext } from '@/api/related-context';
-import { RelatedContextItem } from '@/components/RelatedContextItem';
 import { useCurrentContext } from '@equinor/fusion-framework-react-app/context';
+import {
+  type ErrorElementProps,
+  type LoaderFunctionArgs,
+  type RouteComponentProps,
+  useNavigate,
+} from '@equinor/fusion-framework-react-router';
 import { useState } from 'react';
+import styled from 'styled-components';
 
+import {
+  createRelatedContextQuery,
+  type RelatedContext,
+} from '@/api/related-context';
+import type { RelatedContextSchema } from '@/api/related-context/models';
 import { AppPageContainer } from '@/components/AppPageContainer';
 import { ContextDetailSideSheet } from '@/components/ContextDetailSideSheet';
-import type { RelatedContextSchema } from '@/api/related-context/models';
+import { RelatedContextItem } from '@/components/RelatedContextItem';
 
 // Styled component for the related contexts grid layout
 const Styled = {
@@ -30,38 +39,58 @@ const Styled = {
 };
 
 /**
- * Related context page with data fetching and display.
+ * Route loader for fetching related contexts before rendering the page.
  *
- * Fetches and displays related contexts for the current context using React Query.
- * Includes loading states, error handling, and detail viewing capabilities.
+ * Uses the Fusion Framework HTTP module provided via router context to fetch
+ * related contexts for the active `:contextId` route parameter.
+ */
+export const clientLoader = async ({
+  params,
+  request,
+  fusion,
+}: LoaderFunctionArgs<{ contextId: string }>): Promise<RelatedContext[]> => {
+  if (!params.contextId) {
+    return [];
+  }
+
+  const httpClient = fusion.modules.http.createClient('context');
+  const queryRelatedContexts = createRelatedContextQuery(httpClient);
+  return queryRelatedContexts(params.contextId, { signal: request.signal });
+};
+
+/**
+ * Fallback shown while `clientLoader` resolves during initial hydration.
+ */
+export const HydrateFallback = () => <div>Loading...</div>;
+
+/**
+ * Route error boundary for related context loading or rendering failures.
+ */
+export const ErrorElement = ({ error }: ErrorElementProps) => {
+  const message = error instanceof Error ? error.message : String(error);
+  return <div>Error: {message}</div>;
+};
+
+/**
+ * Related context page with route-level data loading and display.
+ *
+ * Displays related contexts loaded via `clientLoader` for the `:contextId`
+ * route parameter, with context switching and detail viewing capabilities.
  *
  * @returns JSX element containing the related context page content
  *
  * @component
  */
-export const RelatedContextPage = () => {
-  // Get current context and context setter from Fusion Framework
-  const { currentContext, setCurrentContext } = useCurrentContext();
-
-  // Fetch related contexts using React Query hook
-  // This demonstrates data fetching with proper loading and error states
-  const { data, isLoading, error } = useRelatedContext(currentContext?.id);
+export const RelatedContextPage = ({
+  loaderData: data,
+}: RouteComponentProps<RelatedContext[]>) => {
+  const { setCurrentContext } = useCurrentContext();
+  const navigate = useNavigate();
 
   // State for the selected context in the detail side sheet
   const [selectedContext, setSelectedContext] =
     useState<RelatedContextSchema | null>(null);
 
-  // Handle loading state
-  if (isLoading) {
-    return <div>Loading...</div>;
-  }
-
-  // Handle error state
-  if (error) {
-    return <div>Error: {(error as Error).message}</div>;
-  }
-
-  // Handle no data state
   if (!data) {
     return <div>No data</div>;
   }
@@ -85,9 +114,10 @@ export const RelatedContextPage = () => {
           <RelatedContextItem
             key={context.id}
             context={context}
-            // Handle setting this context as the current context
+            // Update both the active Fusion context and URL so clientLoader refetches
             onClick={(context) => {
               setCurrentContext(context.id);
+              navigate(`/${context.id}/related`);
             }}
             // Handle showing detailed information about this context
             onShowDetails={(context) => {

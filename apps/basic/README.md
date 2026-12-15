@@ -17,7 +17,7 @@ This template is designed for developers who want to:
 - **Context Management**: Full integration with Fusion Framework's context system
 - **Navigation System**: Built-in routing with Fusion Framework's React Router integration
 - **EDS Integration**: Equinor Design System components and theming
-- **Data Fetching**: React Query integration for efficient data management
+- **Data Fetching**: Route-level data loading via Fusion Router `clientLoader` and Fusion HTTP client
 - **TypeScript Support**: Full TypeScript support with strict type checking
 - **Modern React**: Hooks, functional components, and modern React patterns
 - **Production Ready**: Follows best practices for micro-frontend architecture
@@ -30,7 +30,7 @@ This template demonstrates a complete Fusion Framework application with:
 - **Context Integration**: Uses Fusion Framework's context system for user and organization data
 - **Navigation Module**: Implements routing with context-aware navigation
 - **Component Library**: EDS components for consistent UI/UX
-- **Data Layer**: React Query for server state management
+- **Data Layer**: Fusion Router `clientLoader` with the Fusion HTTP client
 - **Type Safety**: Comprehensive TypeScript integration
 
 ## Getting Started
@@ -51,7 +51,7 @@ pnpm build
 ```
 apps/basic/
 ├── src/
-│   ├── App.tsx                    # Main application component with React Query setup
+│   ├── App.tsx                    # Main application component with routing setup
 │   ├── Router.tsx                 # Application routing configuration
 │   ├── config.ts                  # Fusion Framework configuration
 │   ├── index.tsx                  # Application bootstrap and entry point
@@ -69,10 +69,9 @@ apps/basic/
 │   │       └── RelatedContextPage.tsx    # Related context page
 │   └── api/                       # API layer and data management
 │       └── related-context/       # Related context API
-│           ├── hooks.ts           # Custom hooks for data fetching
 │           ├── index.ts           # API exports
 │           ├── models.ts          # Data models and types
-│           ├── query.ts           # React Query configurations
+│           ├── query.ts           # HTTP query factory
 │           ├── selectors.ts       # Data selectors
 │           └── types.ts           # TypeScript type definitions
 ├── dist/                          # Built application output (generated)
@@ -84,10 +83,8 @@ apps/basic/
 ## 🛠️ Key Files Explained
 
 ### `src/App.tsx` - Main Application Component
-The root component that sets up the application with React Query and routing:
-- **React Query Setup**: Configures QueryClient with optimal defaults
-- **Provider Wrapping**: Wraps the app with necessary providers
-- **Development Tools**: Includes React Query DevTools for debugging
+The root component that sets up the application with Fusion routing:
+- **Router Mounting**: Mounts the Fusion Router for navigation and route-level data loading
 - **Template Structure**: Demonstrates proper app-level setup
 
 **What to customize**: Add global providers, error boundaries, or theme providers as needed.
@@ -130,8 +127,8 @@ Contains page-level components that represent different routes:
 
 ### `src/api/` - API Layer
 Contains data fetching logic and API integration:
-- **React Query Integration**: Uses React Query for efficient data fetching
-- **Custom Hooks**: Provides reusable hooks for data operations
+- **Fusion HTTP Client**: Uses Fusion Framework's HTTP module for authenticated API requests
+- **Query Factories**: Provides reusable query functions called from route `clientLoader`s
 - **Type Safety**: Full TypeScript support for API operations
 - **Data Models**: Defines data structures and types
 
@@ -175,11 +172,11 @@ Equinor Design System components and theming:
 - **Tokens**: Design tokens for consistent styling
 
 #### Data Fetching
-React Query integration for efficient data management:
-- **Query Client**: Configured with optimal defaults
-- **Custom Hooks**: Reusable hooks for data operations
-- **Caching**: Intelligent caching and background updates
-- **DevTools**: Development tools for debugging queries
+Route-level data loading with Fusion Router `clientLoader`:
+- **Client Loaders**: Fetch data before rendering via `fusion.modules.http`
+- **Cancellation**: Passes `request.signal` so navigating away aborts in-flight requests
+- **Error Boundaries**: Route-level `ErrorElement` handles loader and render errors
+- **Hydration Fallback**: `HydrateFallback` renders while initial data is loading
 
 ### 3. Customization Guide
 
@@ -221,15 +218,20 @@ export const MyComponent = () => {
 
 #### Step 4: Add Data Fetching
 ```typescript
-// In src/api/my-feature/hooks.ts
-import { useQuery } from 'react-query';
+// In src/pages/MyPage.tsx
+import type {
+    LoaderFunctionArgs,
+    RouteComponentProps,
+} from '@equinor/fusion-framework-react-router';
 
-export const useMyData = () => {
-    return useQuery({
-        queryKey: ['my-data'],
-        queryFn: () => fetch('/api/my-data').then(res => res.json()),
-    });
+export const clientLoader = async ({ request, fusion }: LoaderFunctionArgs) => {
+    const httpClient = fusion.modules.http.createClient('my-api');
+    return httpClient.json('/my-data', { signal: request.signal });
 };
+
+export default function MyPage({ loaderData }: RouteComponentProps) {
+    return <pre>{JSON.stringify(loaderData, null, 2)}</pre>;
+}
 ```
 
 ## 🔧 Key Dependencies
@@ -247,8 +249,7 @@ export const useMyData = () => {
 - `styled-components` - CSS-in-JS styling
 
 ### Routing & Data
-- `@equinor/fusion-framework-react-router` - Fusion React Router integration
-- `react-query` - Data fetching and caching
+- `@equinor/fusion-framework-react-router` - Fusion React Router integration and route loaders
 - `rxjs` - Reactive programming utilities
 
 ### Development
@@ -301,20 +302,31 @@ const MyComponent = () => {
 };
 ```
 
-### Data Fetching with React Query
+### Data Fetching with Fusion Router `clientLoader`
 ```typescript
-import { useQuery } from 'react-query';
-import { useCurrentContext } from '@equinor/fusion-framework-react-app/context';
+import type {
+    LoaderFunctionArgs,
+    RouteComponentProps,
+} from '@equinor/fusion-framework-react-router';
 
-const useContextData = () => {
-    const { currentContext } = useCurrentContext();
-    
-    return useQuery({
-        queryKey: ['context-data', currentContext?.id],
-        queryFn: () => fetch(`/api/context/${currentContext?.id}`).then(res => res.json()),
-        enabled: !!currentContext?.id,
+export const clientLoader = async ({
+    params,
+    request,
+    fusion,
+}: LoaderFunctionArgs<{ contextId: string }>) => {
+    if (!params.contextId) {
+        return [];
+    }
+
+    const httpClient = fusion.modules.http.createClient('context');
+    return httpClient.json(`/contexts/${params.contextId}/relations`, {
+        signal: request.signal,
     });
 };
+
+export default function MyContextPage({ loaderData }: RouteComponentProps) {
+    return <pre>{JSON.stringify(loaderData, null, 2)}</pre>;
+}
 ```
 
 ### Navigation with Context
@@ -351,7 +363,6 @@ const MyComponent = () => {
 - [EDS Tokens](https://eds.equinor.com/tokens/)
 
 ### React & TypeScript
-- [React Query Documentation](https://tanstack.com/query/latest)
 - [React Router Documentation](https://reactrouter.com/)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
 - [React TypeScript Cheatsheet](https://react-typescript-cheatsheet.netlify.app/)
@@ -381,10 +392,10 @@ const MyComponent = () => {
 - **Styling issues**: Verify that EDS tokens and themes are properly configured
 - **Icon not showing**: Ensure EDS icons are properly imported and used
 
-#### React Query Issues
-- **Data not fetching**: Check that query keys and functions are correct
-- **Caching issues**: Verify that query client is properly configured
-- **DevTools not showing**: Ensure React Query DevTools are included in development
+#### Data Loading Issues
+- **Data not loading**: Verify the route exports `clientLoader` and uses the expected `:contextId` parameter
+- **HTTP client errors**: Ensure the required service client is registered in `config.ts`
+- **Unhandled errors**: Export an `ErrorElement` component from the route file to display loader errors
 
 ### Getting Help
 
