@@ -208,6 +208,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@remix-run/router@1': ^1.23.3
+
 importers:
 
   .:
@@ -728,7 +731,7 @@ packages:
     peerDependencies:
       '@equinor/fusion-framework-module': ^6.2.1
       '@equinor/fusion-observable': ^9.2.7
-      '@remix-run/router': ^1.0.0
+      '@remix-run/router': ^1.23.3
       rxjs: ^7.0.0
 
   '@equinor/fusion-framework-module-service-discovery@10.3.2':

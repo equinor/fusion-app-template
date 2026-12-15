@@ -20,6 +20,11 @@
 packages:
   - "apps/**"
 
+# Security overrides for transitive dependencies (Dependabot alerts)
+# Remove @remix-run/router@1 once @equinor/fusion-framework-module-navigation requires >=1.23.3
+overrides:
+  "@remix-run/router@1": ^1.23.3
+
 allowBuilds:
   "@azure/msal-node-extensions": false
   esbuild: false
