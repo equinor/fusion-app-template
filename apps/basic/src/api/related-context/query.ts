@@ -9,6 +9,11 @@
 import type { IHttpClient } from '@equinor/fusion-framework-react-app/http';
 import { relatedContextResponseSelector } from './selectors';
 
+export interface RelatedContextQueryOptions {
+  filter?: string;
+  signal?: AbortSignal;
+}
+
 /**
  * Creates a query function for fetching related contexts.
  *
@@ -17,16 +22,12 @@ import { relatedContextResponseSelector } from './selectors';
  *
  */
 export const createRelatedContextQuery = (httpClient: IHttpClient) => {
-  // Return a function that can be called to fetch related contexts
-  return (contextId: string, filter?: string) => {
-    // Construct the API endpoint with optional filter parameter
-    // This follows the Fusion Framework API pattern for context relations
-    const endpoint = `/contexts/${contextId}/relations${filter ? `?$filter=${encodeURIComponent(filter)}` : ''}`;
+  return (contextId: string, options?: RelatedContextQueryOptions) => {
+    const endpoint = `/contexts/${contextId}/relations${options?.filter ? `?$filter=${encodeURIComponent(options.filter)}` : ''}`;
 
-    // Make the HTTP request using the Fusion Framework HTTP client
-    // The selector transforms the raw API response into our application types
     return httpClient.json(endpoint, {
       selector: relatedContextResponseSelector,
+      signal: options?.signal,
     });
   };
 };
