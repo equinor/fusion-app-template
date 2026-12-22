@@ -75,7 +75,7 @@ jobs:
       # This step requires write permissions to create releases and publish packages
       - name: 🤖 Create Release Pull Request Fusion App Application
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           github-token: ${{ secrets.PAT_TOKEN || github.token }}
           pr-title: '🤖 Bip Bop - Fusion Application Release'
