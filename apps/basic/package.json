@@ -44,14 +44,14 @@
     "@equinor/eds-core-react": "^2.6.4",
     "@equinor/eds-icons": "^1.6.0",
     "@equinor/eds-tokens": "^2.3.2",
-    "@equinor/fusion-framework-cli": "^15.8.3",
+    "@equinor/fusion-framework-cli": "^15.8.6",
     "@equinor/fusion-framework-module-http": "^9.0.0",
     "@equinor/fusion-framework-module-navigation": "^8.0.1",
     "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
-    "@equinor/fusion-framework-react-app": "^14.4.2",
+    "@equinor/fusion-framework-react-app": "^14.4.4",
     "@equinor/fusion-framework-react-router": "^2.4.10",
     "@equinor/fusion-framework-react-module-context": "^7.0.6",
-    "@equinor/fusion-observable": "^9.2.6",
+    "@equinor/fusion-observable": "^9.3.0",
     "@equinor/fusion-react-side-sheet": "^3.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -62,9 +62,9 @@
     "@biomejs/biome": "^2.6.11",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=24.0.0",
     "pnpm": ">=10.0.0"
