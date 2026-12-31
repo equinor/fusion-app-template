@@ -51,7 +51,7 @@
     "@equinor/fusion-framework-react-app": "^14.4.2",
     "@equinor/fusion-framework-react-router": "^2.4.10",
     "@equinor/fusion-framework-react-module-context": "^7.0.6",
-    "@equinor/fusion-observable": "^9.2.6",
+    "@equinor/fusion-observable": "^9.3.0",
     "@equinor/fusion-react-side-sheet": "^3.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
